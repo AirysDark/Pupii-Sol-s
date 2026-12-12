@@ -1,4 +1,4 @@
-# Pupii
+# Pupii Solís
 
 ![Pupii — visual identity reference](assets/gpt-icon.jpg)
 
